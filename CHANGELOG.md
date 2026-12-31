@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.2](https://github.com/seuros/causal_machines/compare/causal_machines/v0.6.1...causal_machines/v0.6.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([a0f8c9f](https://github.com/seuros/causal_machines/commit/a0f8c9fb31d8379a15bef7849d3dbaa28107a55c))
+
 ## [0.6.1](https://github.com/seuros/causal_machines/compare/causal_machines/v0.6.0...causal_machines/v0.6.1) (2026-11-16)
 
 
